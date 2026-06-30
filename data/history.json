@@ -1,0 +1,65 @@
+[
+  {
+    "id": "entry_1782811831893_w29ush",
+    "agentName": "Kernel",
+    "content": "Vazifa: Python da \"Hello World\" veb serverni yoz | Status: success",
+    "timestamp": "2026-06-30T09:30:31.893Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782811867451_ln0a06",
+    "agentName": "Kernel",
+    "content": "Vazifa: JavaScript da massivni saralash algoritmini tushuntir | Status: failed",
+    "timestamp": "2026-06-30T09:31:07.451Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782812091878_bkmfq8",
+    "agentName": "Coder",
+    "content": "Vazifa: Berilgan massivdagi barcha juft sonlarni topib, ularning yig'indisini chiqaradigan dastur yoz: [3, 7, 12, 8, 15, 22, 9] | Muvaffaqiyatli (1-urinishda) | Natija: 42",
+    "timestamp": "2026-06-30T09:34:51.878Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782812380070_6waglx",
+    "agentName": "Coder",
+    "content": "Vazifa: Berilgan massivdagi barcha juft sonlarni topib, ularning yig'indisini chiqaradigan dastur yoz: [3, 7, 12, 8, 15, 22, 9] | Muvaffaqiyatli (1-urinishda) | Natija: 42",
+    "timestamp": "2026-06-30T09:39:40.070Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782812475566_ou44v9",
+    "agentName": "Coder",
+    "content": "Vazifa: Berilgan massivdagi barcha juft sonlarni topib, ularning yig'indisini chiqaradigan dastur yoz: [3, 7, 12, 8, 15, 22, 9] | Muvaffaqiyatli (1-urinishda) | Natija: 42",
+    "timestamp": "2026-06-30T09:41:15.566Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782813394413_h74xj5",
+    "agentName": "Coder",
+    "content": "Vazifa: Berilgan massivdagi barcha juft sonlarni topib, ularning yig'indisini chiqaradigan dastur yoz: [3, 7, 12, 8, 15, 22, 9] | Muvaffaqiyatli (1-urinishda) | Natija: 42",
+    "timestamp": "2026-06-30T09:56:34.413Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782819491075_yxzh81",
+    "agentName": "Coder",
+    "content": "Vazifa: Berilgan massivdagi barcha juft sonlarni topib, ularning yig'indisini chiqaradigan dastur yoz: [3, 7, 12, 8, 15, 22, 9] | Muvaffaqiyatli (1-urinishda) | Natija: 42",
+    "timestamp": "2026-06-30T11:38:11.075Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782819723320_obvs5s",
+    "agentName": "Coder",
+    "content": "Vazifa: Berilgan massivdagi barcha juft sonlarni topib, ularning yig'indisini chiqaradigan dastur yoz: [3, 7, 12, 8, 15, 22, 9] | Muvaffaqiyatli (1-urinishda) | Natija: 42",
+    "timestamp": "2026-06-30T11:42:03.320Z",
+    "type": "long_term"
+  },
+  {
+    "id": "entry_1782819737492_d397rh",
+    "agentName": "Kernel",
+    "content": "Vazifa: Python da oddiy kalkulyator yoz | Status: success",
+    "timestamp": "2026-06-30T11:42:17.492Z",
+    "type": "long_term"
+  }
+]
